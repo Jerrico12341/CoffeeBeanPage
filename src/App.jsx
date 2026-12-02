@@ -54,3 +54,57 @@
 // for the navigation links in the NavBar.
 
 /* --- YOUR COMPONENT CODE GOES HERE --- */
+import HeroSection from "./components/HeroSection";
+
+
+export default function App(){
+
+
+
+    return (
+        <div className="app">
+
+            {/* NavBar */}
+
+            {/* Hero Section */}
+            <section className="hero bg-hero">
+                <div className="hero-grid">
+                    <HeroSection />
+                </div>
+            </section>
+
+            {/* features/carousel */}
+            <section className="features bg-features" id="shop">
+                {/* Featues component */}
+            </section>
+
+            {/* Product showcase */}
+            <section className="bg-cta">
+                {/* product showcase component */}
+            </section>
+
+            {/* CTA */}
+            <section className="bg-cta">
+                {/* cta component */}
+            </section>
+
+            {/* about */}
+            <section className="bg-cta" id="about">
+                {/* about section component */}
+            </section>
+
+            {/* contact */}
+            <section className="bg-cta" id="contact">
+                {/* contact component */}
+            </section>
+
+            {/* footer */}
+            <section className="bg-footer">
+                {/* footer component */}
+            </section>
+        </div>
+
+
+
+    )
+}

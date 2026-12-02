@@ -83,3 +83,62 @@
 //   - Floating price badge (circular badge showing "FROM $14.99 per bag")
 
 /* --- YOUR COMPONENT CODE GOES HERE --- */
+
+// named imports have {} also used for third party librarys
+import {motion, useScroll, useTransform} from "framer-motion";
+
+// default imports do not use {} and import specific individual items
+import heroBeans from "../assets/hero-beans.png";
+import Button from "./ui/Button";
+import Badge from "./ui/Badge";
+
+
+// animation states for the headline container -> staggerchildren delays each word by 0.12 seconds
+const textVariants = {
+    hidden: {},
+    visible: {transition: {staggerChildren: 0.12}}
+};
+
+//animation state for each individual word: invisible, down 60px and tilted
+const wordVariant ={
+    hidden: {opacity: 0, y: 60, rotateX: -40},
+    visible: {
+        opacity: 1,
+        y: 0,
+        rotateX: 0,
+        transition: {duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94]}
+    }
+};
+
+
+
+
+export default function HeroSection(){
+
+//create a live value to track how far the page has scrolled
+    const {scrollY} = useScroll();
+
+    const imgScale = useTransform(scrollY, [0, 600], [1.35, 0.9]);
+    const imgOpacity = useTransform(scrollY, [0, 500], [1, 0]);
+    const imgY = useTransform(scrollY, [0, 600], [0, 100]);
+
+
+
+
+    return (
+      //fragment -> groups elements together without an extra wrapper tag
+      <>
+        <div id="home" className="hero-text-column">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.1 }}
+          >
+            <Badge variant="outline" className="mb-5">
+              ✦ Premium Coffee Beans — Roasted Fresh Daily
+            </Badge>
+          </motion.div>
+        </div>
+      </>
+    );
+}

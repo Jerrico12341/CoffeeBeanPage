@@ -30,7 +30,6 @@
 
 /* --- YOUR IMPORTS GO HERE --- */
 
-
 // STEP 2: Create and export the App component
 // Use: export default function App() { ... }
 //
@@ -57,54 +56,47 @@
 import HeroSection from "./components/HeroSection";
 import FooterSection from "./components/FooterSection";
 import NavBar from "./components/NavBar";
+import RibbonTicker from "./components/RibbonTicker";
 
-export default function App(){
+export default function App() {
+  return (
+    <div className="app">
+      <NavBar />
 
-
-
-    return (
-        <div className="app">
-            <NavBar/>
-
-            {/* Hero Section */}
-            <section className="hero bg-hero">
-                <div className="hero-grid">
-                    <HeroSection />
-                </div>
-            </section>
-
-            {/* features/carousel */}
-            <section className="features bg-features" id="shop">
-                {/* Featues component */}
-            </section>
-
-            {/* Product showcase */}
-            <section className="bg-cta">
-                {/* product showcase component */}
-            </section>
-
-            {/* CTA */}
-            <section className="bg-cta">
-                {/* cta component */}
-            </section>
-
-            {/* about */}
-            <section className="bg-cta" id="about">
-                {/* about section component */}
-            </section>
-
-            {/* contact */}
-            <section className="bg-cta" id="contact">
-                {/* contact component */}
-            </section>
-
-            {/* footer */}
-            <section className="bg-footer">             
-                <FooterSection/>               
-            </section>
+      {/* Hero Section */}
+      <section className="hero bg-hero">
+        <div className="hero-grid">
+          <HeroSection />
         </div>
+      </section>
 
+      <RibbonTicker />
 
+      {/* features/carousel */}
+      <section className="features bg-features" id="shop">
+        {/* Featues component */}
+      </section>
 
-    )
+      {/* Product showcase */}
+      <section className="bg-cta">{/* product showcase component */}</section>
+
+      {/* CTA */}
+      <section className="bg-cta">{/* cta component */}</section>
+
+      {/* about */}
+      <section className="bg-cta" id="about">
+        {/* about section component */}
+      </section>
+
+      {/* contact */}
+      <section className="bg-cta" id="contact">
+        {/* contact component */}
+      </section>
+
+      {/* footer */}
+      <section className="bg-footer">
+        <FooterSection />
+      </section>
+    </div>
+  );
 }

@@ -58,6 +58,7 @@ import FooterSection from "./components/FooterSection";
 import NavBar from "./components/NavBar";
 import RibbonTicker from "./components/RibbonTicker";
 import FeaturesSection from "./components/FeaturesSection";
+import ProductShowcase from "./components/ProductShowcase";
 
 export default function App() {
   return (
@@ -79,7 +80,7 @@ export default function App() {
         </section>
 
       {/* Product showcase */}
-      <section className="bg-cta">{/* product showcase component */}</section>
+      <section className="bg-cta"><ProductShowcase/></section>
 
       {/* CTA */}
       <section className="bg-cta">{/* cta component */}</section>

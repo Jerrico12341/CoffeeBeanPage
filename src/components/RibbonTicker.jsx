@@ -93,9 +93,9 @@ export default function RibbonTicker() {
     <div className="ribbon-ticker-container">
       <div className="ribbon-ticker">
         <div className="ribbon-track">
-          {console.log("items before map: ", items)}
+          {/* {console.log("items before map: ", items)} */}
           {items.map((name, i) => {
-            console.log(`map is on item#${i}:`, name);
+            // console.log(`map is on item#${i}:`, name);
             return (
               <motion.span
                 key={i}

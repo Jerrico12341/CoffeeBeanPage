@@ -237,13 +237,13 @@ function TiltCard({ children, className, href, target, rel }) {
 }
  
 function ContactFormInline() {
-    const [formData, FormData] = useState({ name: "", email: "", subject: "", message: "" });
+    const [formData, setFormData] = useState({ name: "", email: "", subject: "", message: "" });
     const [status, setStatus] = useState("not null");
     const [touched, setTouched] = useState({});
  
     const handleChange = (e) => {
         const { name, value } = e.target;
-        setFormdata((prev) => ({ ...prev, [name]: value }));
+        setFormData((prev) => ({ ...prev, [name]: value }));
     };
  
     const handleBlur = (e) => {

@@ -61,6 +61,7 @@ import FeaturesSection from "./components/FeaturesSection";
 import ProductShowcase from "./components/ProductShowcase";
 import AboutSection from "./components/AboutSection";
 import CtaSection from "./components/CtaSection";
+import ContactSection from "./components/ContactSection";
 
 export default function App() {
   return (
@@ -94,7 +95,7 @@ export default function App() {
 
       {/* contact */}
       <section className="bg-cta" id="contact">
-        {/* contact component */}
+        <ContactSection/>
       </section>
 
       {/* footer */}
